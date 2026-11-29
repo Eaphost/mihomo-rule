@@ -2227,6 +2227,7 @@
 +.auricularemonsterbeats.com
 +.auricularesbeatsbaratosshop.com
 +.auricularesbeatsmarkt.com
++.aurora-customization-usw2.lithium.com
 +.auroraoss.com
 +.ausbeatsbydrdre.com
 +.auth0.com
@@ -4110,6 +4111,7 @@
 +.bravoteens.com
 +.bravotube.net
 +.bravotube.tv
++.bravotv.com
 +.brawlstars.com
 +.brawlstarsgame.com
 +.brazilpartneruniversity.com
@@ -4403,6 +4405,7 @@
 +.cabletvdirectv.com
 +.cachefly.com
 +.cachefly.net
++.cachix.org
 +.cacnw.com
 +.cactusvpn.com
 +.cad-mep.com
@@ -5250,6 +5253,7 @@
 +.cn.sandscotaicentral.com
 +.cn.shafaqna.com
 +.cnbc.com
++.cnbccouncils.com
 +.cnbcfm.com
 +.cnbeta.com
 +.cnbetacdn.com
@@ -5488,6 +5492,7 @@
 +.coursera.community
 +.coursera.help
 +.coursera.org
++.courses.myecnu.org
 +.coverartarchive.org
 +.covid19-rx.org
 +.covid19rx.org
@@ -7940,10 +7945,12 @@
 +.fastlane.ci
 +.fastlane.tools
 +.fastly-edge.com
++.fastly-insights.com
 +.fastly-terrarium.com
 +.fastly.com
 +.fastly.io
 +.fastly.net
++.fastlydns.net
 +.fastlylabs.com
 +.fastlylb.net
 +.fastpic.ru
@@ -8005,6 +8012,7 @@
 +.fc2ppv.tv
 +.fcacebook.com
 +.fcaebook.com
++.fce.gg
 +.fcebook.com
 +.fcebookk.com
 +.fcfacebook.com
@@ -8312,6 +8320,7 @@
 +.fnmt.es
 +.foampositeshoes.com
 +.fochk.org
++.focusfeatures.com
 +.fofg.org
 +.foftolia.com
 +.follasian.com
@@ -9054,6 +9063,7 @@
 +.gemfire.net
 +.gemfury.com
 +.gemini.com
++.gemma.ai
 +.gen.lib.rus.ec
 +.genbank.ru
 +.gencraft.com
@@ -9949,6 +9959,7 @@
 +.hayabusa.media
 +.hayday.com
 +.haydaygame.com
++.hayu.com
 +.hayya.ae
 +.hb4bbbbb.pmhcjk.com
 +.hbabit.com
@@ -10366,6 +10377,7 @@
 +.hkporn.net
 +.hkreadingcity.net
 +.hkreporter.com
++.hkt
 +.hkt-enterprise.com
 +.hkt-eye.com
 +.hkt.com
@@ -11199,6 +11211,7 @@
 +.ilhamtohtiinstitute.org
 +.ilife.gr
 +.ilife.wang
++.illumination.com
 +.illusion111.com
 +.illusionas.com
 +.illusionchn.com
@@ -13665,15 +13678,18 @@
 +.megacamz.com
 +.megaeth.com
 +.megafilmporno.com
++.megafon.cloud
 +.megafon.com
 +.megafon.ru
 +.megafonpro.ru
++.megapbx.ru
 +.megaphone.fm
 +.megapornfreehd.com
 +.megaporno.com.br
 +.megapornpics.com
 +.megaproxy.com
 +.megas4.com
++.megatech-it.ru
 +.megatitsminka.com
 +.megogo.net
 +.megurineluka.com
@@ -13759,6 +13775,7 @@
 +.mgo.com
 +.mgoon.com
 +.mgstage.com
++.mgts.ru
 +.mh4u.org
 +.mhcb.ru
 +.mhcbr.ru
@@ -14279,6 +14296,7 @@
 +.mobile01.com
 +.mobilefacebook.com
 +.mobileicq.com
++.mobileid.ru
 +.mobileinternational.com
 +.mobilemarketo.com
 +.mobileme.dk
@@ -14598,7 +14616,6 @@
 +.msk.kitazawa.me
 +.msn.com
 +.msn.net
-+.msnbc.com
 +.msnewskids.com
 +.msnewskids.net
 +.msnewskids.org
@@ -14649,6 +14666,7 @@
 +.mullvad.net
 +.mult34.com
 +.multicurrencycashpassport.com
++.multifon.ru
 +.multiply.com
 +.multiplydiversity.com
 +.multporn.net
@@ -14977,8 +14995,11 @@
 +.nbcolympics.com
 +.nbcsports.com
 +.nbcudigitaladops.com
++.nbcumv.com
 +.nbcuni.com
++.nbcunicareers.com
 +.nbcuniversal.com
++.nbcuniversalprivacy.com
 +.nbdh15.buzz
 +.nbtvpn.com
 +.nbys.tv
@@ -15716,6 +15737,7 @@
 +.o3o.ca
 +.o3t.ru
 +.o3team.ru
++.o7.com
 +.oaistatic.com
 +.oaistatsig.com
 +.oaiusercontent.com
@@ -15911,6 +15933,7 @@
 +.onion.ly
 +.onionshare.org
 +.onkakao.net
++.onlime.ru
 +.online-deals.net
 +.online-instagram.com
 +.online.recoveryversion.org
@@ -16438,6 +16461,7 @@
 +.pbxes.org
 +.pc.com
 +.pca.st
++.pccw
 +.pccw.com
 +.pccwglobal.com
 +.pccwsolutions.com
@@ -17894,6 +17918,7 @@
 +.renyurenquan.org
 +.renzhe.cloud
 +.repe21.com
++.replit.com
 +.repo.new
 +.report-megafon.ru
 +.repotama.com
@@ -18056,6 +18081,7 @@
 +.roshy.tv
 +.rossiyasegodnya.com
 +.rostaxi.org
++.rostelecom-rb.ru
 +.rostelecom.ru
 +.rou.video
 +.roudao6.buzz
@@ -19392,6 +19418,7 @@
 +.spb.com
 +.spbexchange.ru
 +.spcc-sp.com
++.spd-mgts.ru
 +.speakerdeck.com
 +.spectraltube.com
 +.speedcat.me
@@ -20155,6 +20182,7 @@
 +.telegramdownload.com
 +.telekom.com
 +.telemetry.microsoft.com
++.telemundo.com
 +.telerik.com
 +.telesco.pe
 +.telesell.com
@@ -20698,6 +20726,7 @@
 +.torrentprivacy.com
 +.torrenty.org
 +.torrindex.net
++.tortoisegit.org
 +.tortoisesvn.net
 +.torvpn.com
 +.tosh.comedycentral.com
@@ -21145,6 +21174,7 @@
 +.udndata.com
 +.udnfunlife.com
 +.udtrucksmeena.com
++.udxfpp.com
 +.uflash.tv
 +.uguide.ru
 +.uguide.su
@@ -21209,9 +21239,14 @@
 +.united.ru
 +.unity.com
 +.unity3d.com
++.universalbeijingresort.com
++.universalhorrorunleashed.com
++.universalkidsresort.com
 +.universalorlando.com
 +.universalpictures.com
++.universalpicturesathome.com
 +.universalpicturesinternational.com
++.universalproductsexperiences.com
 +.universalscalablefirmware.org
 +.universalstudioshollywood.com
 +.universitypressscholarship.com
@@ -21239,6 +21274,7 @@
 +.upfrontcfd.com
 +.upfrontfea.com
 +.upghsbc.com
++.uphe.com
 +.upholdjustice.org
 +.upjav.cc
 +.uplay-istrip.com
@@ -21827,6 +21863,7 @@
 +.viu.tv
 +.vivaldi.com
 +.vivaxnxx.com
++.vivox.com
 +.vivthomas.com
 +.vixen.com
 +.vixengroup.com
@@ -23085,6 +23122,7 @@
 +.xn--d1abkf4ap.fun
 +.xn--d1acpjx3f.xn--p1ai
 +.xn--d4ty0ojsqzfd.com
++.xn--e1aapchhekkk.xn--p1ai
 +.xn--e1adjldbbpv.xn--90ais
 +.xn--e1aigb.xn--p1ai
 +.xn--fiq80y.xn--j6w193g
