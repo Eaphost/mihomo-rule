@@ -1220,6 +1220,7 @@
 +.alibabacloud.co.in
 +.alibabacloud.com
 +.alibabacloud.com.my
++.alibabacloudsso.com
 +.alicloud.com
 +.alienware.ae
 +.alienware.at
@@ -15984,6 +15985,7 @@
 +.open.firstory.me
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -16453,6 +16455,7 @@
 +.paywb.com
 +.paywb.ru
 +.payypal.com
++.payzonaecom.com
 +.pbabes.com
 +.pbjar1205.pro
 +.pbs.org
@@ -17525,6 +17528,7 @@
 +.qcomgeo2.com
 +.qctconnect.com
 +.qdiehzz7.me
++.qgcmz.com
 +.qi-gong.me
 +.qiandao.today
 +.qianglie.com
@@ -18488,6 +18492,7 @@
 +.search.aol.com
 +.search.com
 +.search.xxx
++.searchgpt.com
 +.searchlightpictures.com
 +.searx.me
 +.seasidestory.tokyo
@@ -19204,6 +19209,7 @@
 +.sngb.ru
 +.snjulebu.com
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snmc.io
 +.snow.me
@@ -21631,6 +21637,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vibes.ai
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
@@ -22235,6 +22242,7 @@
 +.wa.me
 +.waccas.com
 +.waffle1999.com
++.waifulabs.com
 +.waildberies.ru
 +.wainao.me
 +.waisongcha.com
@@ -23167,6 +23175,7 @@
 +.xn--ruq8a011kt6y.xn--hxt814e
 +.xn--sgt856gbjl.cc
 +.xn--sjqr38j.com
++.xn--tiq30f9x7a5ym3tz.com
 +.xn--tkry91n.com
 +.xn--u2u927b.com
 +.xn--ubt498knmf.com
@@ -23699,6 +23708,7 @@
 +.yb-payment.ru
 +.yccdn.ru
 +.yclients.com
++.yclients.ru
 +.ycombinator.com
 +.ydb.tech
 +.yeahteentube.com
